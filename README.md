@@ -1,4 +1,10 @@
-##### First Commit Added - More information coming out soon. 
-# PangeaOS - by Gabriel Vuksani
-PangeaOS is an app which is built on HTML, CSS and JavaScript and its purpose is to mimick the iOS ecosystem, feel and look. This project was built from scratch and it acts as a Web Application, making it compatable with any mobile device.
-### Files are available to download: https://github.com/gabrielvuksani/inuclearapp/archive/refs/heads/main.zip
+# PangeaOS
+
+An old web app that looked and felt like iOS. I built it with HTML, CSS and JavaScript and added this copy in 2022. It is no longer worked on, and its website is offline.
+
+The code stays here to read. Please do not host it: some pages load scripts from old ad networks and link to sites I do not run.
+
+- `beta` is PangeaOS itself.
+- `11.0` is an earlier version, called iPhoneMirror.
+- `android` has Android copies of both.
+- `index.html` is the front page from when it was called iNuclearApp.
